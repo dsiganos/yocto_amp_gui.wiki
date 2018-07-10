@@ -1,1 +1,1 @@
-Welcome to the yocto_amp_gui wiki!
+http://www.yoctopuce.com/EN/products/usb-electrical-sensors/yocto-amp
